@@ -16,7 +16,11 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+    - name: Set working directory to rust-oku
+      run: pwd && ls
     - name: Build
       run: cargo build --verbose
+      working-directory: rust-oku
     - name: Run tests
       run: cargo test --verbose
+      working-directory: rust-oku
