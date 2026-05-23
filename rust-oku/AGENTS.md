@@ -12,6 +12,9 @@ Bu repoda calisan herkes icin kurallar:
 - Uretim hikayesi veya gercek dunya etkisi eklenir.
 - Bozuk kod ornekleri saklanir; cunku hata ogretir.
 - Markdown temiz ve okunabilir tutulur.
+- Mumkun olan her bolumde `EXAMPLES` eklenir.
+- Ornekler farkli bakis acilariyla verilir: Core, DB, App, Script.
+- Operatorler anlatilirken sembol ezberi degil, ownership ve hata akisi dusuncesi anlatilir.
 
 ## Yazim Tonu
 
@@ -35,9 +38,18 @@ Kisa giris
 ## WHY THIS EXISTS
 ## HOW THE CPU SEES THIS
 ## REAL WORLD
+## EXAMPLES
 ## WHAT CAN GO WRONG
 ## DEBUG MISSION
 ## Quiz
 ## Challenge
 ```
 
+EXAMPLES bolumunde mumkunse:
+
+```text
+Core: cekirdek Rust dili
+DB: storage, index, log, protocol
+App: config, error, service loop
+Script: CLI, stdin/stdout, exit code
+```

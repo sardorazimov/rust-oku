@@ -107,6 +107,19 @@ Bu tarz bilerek var. Cunku sistem programlama sadece teori degil; hata mesaji ok
 - [Production Rust Checklist](production/production-rust-checklist.md)
 - [Rust Code Review Checklist](checklists/code-review-checklist.md)
 
+## Kod Ornek Katmani
+
+Her konu sadece anlatimla kalmasin diye ornekler farkli yonlere ayrildi:
+
+- [Rust Operator Dusuncesi](practice/rust-operator-dusuncesi.md)
+- [Core Examples](examples/core/README.md)
+- [DB Examples](examples/db/README.md)
+- [App Examples](examples/app/README.md)
+- [Script Examples](examples/scripts/README.md)
+- [Operator Examples](examples/operators/README.md)
+
+Yeni markdown bolumu yazarken [md-bolum-sablonu.md](templates/md-bolum-sablonu.md) kullan.
+
 ## Son Cumle
 
 Bu repo sana sadece Rust ogretmek istemiyor.

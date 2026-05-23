@@ -26,3 +26,10 @@ Bozuk kod utanilacak sey degil. Bozuk kod, sistemin sinirlarini gosterir.
 - [borrow_error.rs](broken/borrow_error.rs)
 - [async_lock.rs](broken/async_lock.rs)
 
+## Core / DB / App / Script
+
+- [core](core/README.md)
+- [db](db/README.md)
+- [app](app/README.md)
+- [scripts](scripts/README.md)
+- [operators](operators/README.md)
