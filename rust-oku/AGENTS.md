@@ -26,6 +26,19 @@ Kisa cumle kur.
 
 Once sezgi ver, sonra detay ver.
 
+Bu repo kitap gibi sismemeli. Her dosya ceviz cekirdek motor gibi olmali:
+
+```text
+Veri nerede?
+Sahip kim?
+Hata nereye gidiyor?
+CPU ne bekliyor?
+OS dahil mi?
+Uretimde ne patlar?
+```
+
+Her bolum bu sorulardan en az birini net cevaplamali.
+
 ## Bolum Sablonu
 
 Yeni bir ders dosyasi eklerken mumkunse su yapiyi kullan:
@@ -53,3 +66,5 @@ DB: storage, index, log, protocol
 App: config, error, service loop
 Script: CLI, stdin/stdout, exit code
 ```
+
+Gereksiz ornek ekleme. Konu DB ile alakasizsa DB basligini zorla doldurma. Ama konu storage, protocol, error, IO veya concurrency ile baglaniyorsa DB/App/Script yonunu goster.

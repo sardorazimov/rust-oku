@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "mini-projects/mini-grep-clone",
+    "mini-projects/mini-tcp-server",
+    "mini-projects/simple-shell",
+    "mini-projects/thread-pool",
+    "mini-projects/tiny-database",
+    "final-boss/rustoku-db",
+]
+

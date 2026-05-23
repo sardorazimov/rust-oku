@@ -39,3 +39,29 @@ Pipe destegi ekle:
 cat file.txt | grep rust
 ```
 
+## Calisan Kod
+
+Bu klasorde cok basit bir shell iskeleti var.
+
+```text
+cargo run
+```
+
+Iceride:
+
+```text
+rustsh> pwd
+rustsh> cd /tmp
+rustsh> ls
+rustsh> exit
+```
+
+Bu kodun asil dersi:
+
+```text
+prompt
+parse
+builtin cd
+process spawn
+exit status
+```

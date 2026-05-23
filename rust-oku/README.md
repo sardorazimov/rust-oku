@@ -29,15 +29,33 @@ rust-oku/
 
 ## Nasil Okunur?
 
-Sirayla gitmek en iyisi:
+Kafa karismasin diye tek ana yol:
 
-1. [ROADMAP.md](ROADMAP.md)
-2. [docs/00-zihin-modeli.md](docs/00-zihin-modeli.md)
-3. [docs/01-bilgisayar-nasil-calisir.md](docs/01-bilgisayar-nasil-calisir.md)
-4. [docs/02-rust-neden-var.md](docs/02-rust-neden-var.md)
-5. [docs/03-c-ve-tehlike.md](docs/03-c-ve-tehlike.md)
+```text
+1. Ceviz cekirdek motoru oku
+2. Zihin modeli ve bellek derslerini oku
+3. Rust ownership/borrow/lifetime derslerini oku
+4. Hata atlasinda derleyici hatalarini coz
+5. Mini projeleri sirayla calistir
+6. Final boss rustoku-db yap
+```
+
+Baslangic:
+
+1. [Ceviz Cekirdek Motor](practice/ceviz-cekirdek-motor.md)
+2. [ROADMAP.md](ROADMAP.md)
+3. [docs/00-zihin-modeli.md](docs/00-zihin-modeli.md)
+4. [docs/01-bilgisayar-nasil-calisir.md](docs/01-bilgisayar-nasil-calisir.md)
+5. [docs/02-rust-neden-var.md](docs/02-rust-neden-var.md)
 6. [docs/04-memory-stack-heap.md](docs/04-memory-stack-heap.md)
-7. Sonra mini projelere gir.
+
+Sonra:
+
+1. [Rust Hata Atlasi](error-atlas/README.md)
+2. [Visual Memory Atlas](visual-atlas/README.md)
+3. [Exercises](exercises/README.md)
+4. [Mini Projects](mini-projects/README.md)
+5. [Final Boss](final-boss/README.md)
 
 ## Bu Repo Neyi Ogretir?
 
@@ -98,6 +116,17 @@ Bu tarz bilerek var. Cunku sistem programlama sadece teori degil; hata mesaji ok
 - [simple shell](mini-projects/simple-shell/README.md)
 - [mini grep clone](mini-projects/mini-grep-clone/README.md)
 
+## Tek Komutla Kontrol
+
+Bu repo Cargo workspace icerir.
+
+```text
+cargo check --workspace
+cargo test --workspace
+```
+
+Workspace sadece calisan Rust projelerini kapsar.
+
 ## Ultra Rustci Paketi
 
 - [Ultra Rustci Yolu](reading-paths/ultra-rustci-yolu.md)
@@ -111,7 +140,9 @@ Bu tarz bilerek var. Cunku sistem programlama sadece teori degil; hata mesaji ok
 
 Her konu sadece anlatimla kalmasin diye ornekler farkli yonlere ayrildi:
 
+- [Ceviz Cekirdek Motor](practice/ceviz-cekirdek-motor.md)
 - [Rust Operator Dusuncesi](practice/rust-operator-dusuncesi.md)
+- [Her Yone Ornekler](examples/HER-YONE-ORNEKLER.md)
 - [Core Examples](examples/core/README.md)
 - [DB Examples](examples/db/README.md)
 - [App Examples](examples/app/README.md)
@@ -119,6 +150,16 @@ Her konu sadece anlatimla kalmasin diye ornekler farkli yonlere ayrildi:
 - [Operator Examples](examples/operators/README.md)
 
 Yeni markdown bolumu yazarken [md-bolum-sablonu.md](templates/md-bolum-sablonu.md) kullan.
+
+## Yeni Antrenman Katmanlari
+
+- [Rust Hata Atlasi](error-atlas/README.md)
+- [Visual Memory Atlas](visual-atlas/README.md)
+- [Exercises](exercises/README.md)
+- [Solutions](solutions/ownership/README.md)
+- [Rust vs C vs C++](compare/README.md)
+- [Case Studies](case-studies/README.md)
+- [Final Boss](final-boss/README.md)
 
 ## Son Cumle
 

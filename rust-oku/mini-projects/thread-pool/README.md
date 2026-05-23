@@ -37,3 +37,20 @@ Sonra scheduler yorulur, memory artar, sistem yavaslar.
 
 Thread pool kaynak limitidir.
 
+## Calisan Kod
+
+Bu klasorde dependency'siz basit bir thread pool var.
+
+```text
+cargo test
+cargo run
+```
+
+Bu kodun asil dersi:
+
+```text
+Arc<Mutex<Receiver>>
+worker lifecycle
+Drop ile shutdown
+job ownership
+```

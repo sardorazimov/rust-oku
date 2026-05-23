@@ -35,6 +35,54 @@ IO hazir
 Future A -> poll
 ```
 
+## CEVIZ CEKIRDEK
+
+Async motoru:
+
+```text
+Future is tanimidir.
+Executor poll eder.
+Await state machine boler.
+Waker tekrar siraya koyar.
+```
+
+Async gorunce sor:
+
+```text
+Burada bekleme var mi?
+Blocking is var mi?
+Await boyunca lock tutuluyor mu?
+```
+
+## EXAMPLES
+
+### Core
+
+```rust
+async fn answer() -> u32 {
+    42
+}
+```
+
+Bu ornekte asil mesele fonksiyon cagrilinca future uretir; calismasi icin poll gerekir.
+
+### DB
+
+```rust
+// once remote/disk bekleme
+// sonra kisa sure lock al ve index guncelle
+```
+
+Bu ornekte asil mesele await boyunca index lock'u tutmamaktir.
+
+### App
+
+```rust
+// dis servise her cagri timeout ile gitmeli
+```
+
+Bu ornekte asil mesele async servislerde limitsiz bekleme task biriktirir.
+
 ## WHY THIS EXISTS
 
 Network servislerinde cok bekleme vardir:
@@ -89,4 +137,3 @@ Ipucu: `.await` sirasinda ne tutuluyor?
 2. Future ne zaman ilerler?
 3. Executor ne yapar?
 4. `.await` boyunca mutex tutmak neden tehlikeli?
-

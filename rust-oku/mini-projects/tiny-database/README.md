@@ -39,3 +39,28 @@ Kalicilik, crash recovery, dosya formati ve index gerekir.
 3. Log replay dogru mu?
 4. Yarim kalmis satir varsa ne yapiyorsun?
 
+## Calisan Kod
+
+Bu klasorde stdin uzerinden calisan append-only tiny database iskeleti var.
+
+```text
+cargo run
+SET name ada
+GET name
+DEL name
+QUIT
+```
+
+Varsayilan log dosyasi:
+
+```text
+/tmp/rust-oku-tiny-db.log
+```
+
+Bu kodun asil dersi:
+
+```text
+once log'a yaz
+sonra memory index guncelle
+restart sonrasi replay
+```

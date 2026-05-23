@@ -92,6 +92,54 @@ C'de bu disiplin ekibin omzundadir.
 
 Rust'ta bu disiplinin bir kismi tip sistemine tasinir.
 
+## CEVIZ CEKIRDEK
+
+Rust'in motoru:
+
+```text
+Hiz + bellek guvenligi + sahiplik disiplini
+```
+
+Rust sana sunu sordurur:
+
+```text
+Bu degerin sahibi kim?
+Bu referans ne kadar yasiyor?
+Ayni anda kim yazabilir?
+```
+
+## EXAMPLES
+
+### Core
+
+```rust
+let a = String::from("rust");
+let b = a;
+```
+
+Bu ornekte asil mesele `String` kopyalanmadi; sahiplik `b`'ye gecti.
+
+### DB
+
+```rust
+struct Record {
+    key: String,
+    value: Vec<u8>,
+}
+```
+
+Bu ornekte asil mesele `Record` key ve value buffer'larina sahip olur. Log'a yazarken `&record` ile borrow yeterli olabilir.
+
+### App
+
+```rust
+fn handle(body: Vec<u8>) {
+    println!("{} byte", body.len());
+}
+```
+
+Bu ornekte asil mesele handler body'nin sahipligini alir. Sonra cagiran taraf ayni body'yi kullanamaz.
+
 ## WHAT CAN GO WRONG
 
 Rust da seni her seyden korumaz:
@@ -129,4 +177,3 @@ Cevap verirken su kelimeleri kullan:
 2. Ownership CPU ozelligi mi, dil ozelligi mi?
 3. Rust hangi C hatalarini engellemeye calisir?
 4. `unsafe` ne demektir?
-

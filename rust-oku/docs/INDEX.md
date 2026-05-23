@@ -2,6 +2,11 @@
 
 Bu indeks derslerin hizli haritasidir.
 
+Once su iki dosyayi oku:
+
+- [Ceviz Cekirdek Motor](../practice/ceviz-cekirdek-motor.md)
+- [Rust Operator Dusuncesi](../practice/rust-operator-dusuncesi.md)
+
 ## Temel
 
 - [00 - Zihin Modeli](00-zihin-modeli.md)

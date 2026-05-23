@@ -84,6 +84,52 @@ Rust kodu
 
 Bir `write_all` bile koca bir sistem yolculugudur.
 
+## CEVIZ CEKIRDEK
+
+Bu bolumun motoru:
+
+```text
+Kod sadece metin degil.
+Kod -> derleyici -> CPU -> bellek -> OS zinciridir.
+```
+
+Bir satir kod gordugunde hemen sor:
+
+```text
+Veri nerede?
+CPU ne yapacak?
+OS dahil mi?
+```
+
+## EXAMPLES
+
+### Core
+
+```rust
+let x = 10;
+let y = x + 5;
+```
+
+Bu ornekte asil mesele degisken ismi degil, CPU'nun degerleri register'a alip toplamasidir.
+
+### App
+
+```rust
+println!("merhaba");
+```
+
+Bu ornekte asil mesele `println!` arkasinda format, stdout lock ve write syscall olabilmesidir.
+
+### Script
+
+```rust
+for arg in std::env::args() {
+    println!("{arg}");
+}
+```
+
+Bu ornekte asil mesele programin OS tarafindan verilen argumanlari okumasidir.
+
 ## HOW THE CPU SEES THIS
 
 CPU degisken isimlerini bilmez.
@@ -153,4 +199,3 @@ Kod satiri | Bellekte ne olur? | CPU ne yapar? | OS dahil mi?
 ```
 
 Sonra basit bir `println!` icin doldur.
-

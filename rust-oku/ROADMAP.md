@@ -98,6 +98,10 @@ tinylogd
 
 Bu proje bitince artik Rust syntax bilen biri degil, sistem dusunebilen biri olursun.
 
+Hazir iskelet:
+
+- [final-boss/rustoku-db](final-boss/rustoku-db/README.md)
+
 ## Ultra Rustci Ek Yolu
 
 Daha ileri gitmek icin:
@@ -106,5 +110,10 @@ Daha ileri gitmek icin:
 - [labs/30-gunluk-sistem-rust-kampi.md](labs/30-gunluk-sistem-rust-kampi.md)
 - [quiz/ultra-rustci-sinavi.md](quiz/ultra-rustci-sinavi.md)
 - [debug/hata-avi-senaryolari.md](debug/hata-avi-senaryolari.md)
+- [error-atlas/README.md](error-atlas/README.md)
+- [visual-atlas/README.md](visual-atlas/README.md)
+- [exercises/README.md](exercises/README.md)
+- [compare/README.md](compare/README.md)
+- [case-studies/README.md](case-studies/README.md)
 
 Bu yol artik ders degil, antrenman programidir.

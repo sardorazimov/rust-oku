@@ -46,3 +46,28 @@ PING\n -> PONG\n
 ECHO merhaba\n -> merhaba\n
 ```
 
+## Calisan Kod
+
+Bu klasorde basit line-based TCP server var.
+
+```text
+cargo run
+```
+
+Baska terminal:
+
+```text
+nc 127.0.0.1 7878
+PING
+ECHO merhaba
+QUIT
+```
+
+Bu kodun asil dersi:
+
+```text
+TCP byte stream
+read timeout
+max line length
+client basina handler
+```

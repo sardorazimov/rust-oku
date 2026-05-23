@@ -28,6 +28,58 @@ worker pool
    +--> response
 ```
 
+## CEVIZ CEKIRDEK
+
+Sistem tasarimi motoru:
+
+```text
+Limit koy.
+Hata yolunu tasarla.
+Kaynak yasam suresini bil.
+Gozlem ekle.
+Kapanisi unutma.
+```
+
+Her sistem icin sor:
+
+```text
+Queue sinirli mi?
+Timeout var mi?
+Memory nereye kadar buyur?
+Disk dolarsa ne olur?
+```
+
+## EXAMPLES
+
+### Core
+
+```rust
+struct Limits {
+    max_request_size: usize,
+    max_connections: usize,
+}
+```
+
+Bu ornekte asil mesele limitlerin kodda gorunur olmasidir.
+
+### DB
+
+```rust
+// once log'a yaz
+// sonra memory index'i guncelle
+```
+
+Bu ornekte asil mesele crash olursa index tekrar kurulabilir ama log dogru kalmalidir.
+
+### App
+
+```rust
+// graceful shutdown:
+// yeni request alma, mevcut isi bitir, buffer flush et
+```
+
+Bu ornekte asil mesele servis kapanirken veri kaybetmemektir.
+
 ## WHY THIS EXISTS
 
 Tek fonksiyon yazmak kolaydir.
@@ -90,4 +142,3 @@ Su limitleri belirle:
 2. Timeout neden her dis cagriya gerekir?
 3. Sinirsiz queue neden tehlikeli?
 4. Graceful shutdown nedir?
-

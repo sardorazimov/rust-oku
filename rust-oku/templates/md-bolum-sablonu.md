@@ -6,6 +6,17 @@ Kisa giris.
 
 Bu konu neden var?
 
+## CEVIZ CEKIRDEK
+
+```text
+Veri nerede?
+Sahip kim?
+Hata nereye gidiyor?
+CPU ne bekliyor?
+OS dahil mi?
+Uretimde ne patlar?
+```
+
 ## HOW THE CPU SEES THIS
 
 CPU veya bellek acisindan ne oluyor?
@@ -49,4 +60,3 @@ Gorev.
 1. Soru
 2. Soru
 3. Soru
-

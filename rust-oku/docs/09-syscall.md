@@ -37,6 +37,51 @@ Altinda kabaca:
 write(fd=1, buf, len)
 ```
 
+## CEVIZ CEKIRDEK
+
+Syscall motoru:
+
+```text
+Program dis dunya icin kernel'a gider.
+Kernel kaynaklari korur.
+Syscall bedava degildir.
+```
+
+Sor:
+
+```text
+Bu kod dosya, socket veya stdout kullaniyor mu?
+O zaman OS dahil.
+```
+
+## EXAMPLES
+
+### Core
+
+```rust
+std::fs::read_to_string("config.toml")?;
+```
+
+Bu ornekte asil mesele dosya okumak kernel ile konusur.
+
+### DB
+
+```rust
+use std::io::Write;
+
+file.write_all(b"SET name ada\n")?;
+```
+
+Bu ornekte asil mesele append-only log yazimi syscall ve disk hatasi ihtimali tasir.
+
+### Script
+
+```rust
+eprintln!("hata: dosya yok");
+```
+
+Bu ornekte asil mesele hata mesaji stderr'e gider; scriptlerde stdout/stderr ayrimi onemlidir.
+
 ## HOW THE CPU SEES THIS
 
 Syscall ozel bir gecistir.
@@ -82,4 +127,3 @@ Sure farkini olc.
 2. User space ve kernel space farki nedir?
 3. File descriptor nedir?
 4. Blocking syscall ne demektir?
-

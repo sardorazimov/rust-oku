@@ -30,3 +30,21 @@ Streaming oku:
 BufReader -> lines -> filter -> print
 ```
 
+## Calisan Kod
+
+Bu klasorde calisan bir Rust CLI iskeleti var.
+
+```text
+cargo run -- rust README.md
+cargo run -- -i -n rust README.md
+cat README.md | cargo run -- rust
+```
+
+Bu kodun asil dersi:
+
+```text
+stdin/file ayrimi
+stdout/stderr
+exit code
+streaming okuma
+```
