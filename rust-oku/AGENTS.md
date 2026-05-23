@@ -1,0 +1,43 @@
+# AGENTS.md
+
+Bu repoda calisan herkes icin kurallar:
+
+- Tum icerik Turkce yazilir.
+- Anlatim basit tutulur.
+- Akademik agir dil yerine net ve pratik dil kullanilir.
+- Sadece syntax anlatilmaz; makine modeli anlatilir.
+- Her ana bolumde quiz ve debug mission bulunur.
+- ASCII diyagram varsa kullanilir.
+- "WHY THIS EXISTS" bolumu ihmal edilmez.
+- Uretim hikayesi veya gercek dunya etkisi eklenir.
+- Bozuk kod ornekleri saklanir; cunku hata ogretir.
+- Markdown temiz ve okunabilir tutulur.
+
+## Yazim Tonu
+
+Okuyucuya tepeden bakma.
+
+Zor konuyu saklama.
+
+Kisa cumle kur.
+
+Once sezgi ver, sonra detay ver.
+
+## Bolum Sablonu
+
+Yeni bir ders dosyasi eklerken mumkunse su yapiyi kullan:
+
+```text
+# Baslik
+
+Kisa giris
+
+## WHY THIS EXISTS
+## HOW THE CPU SEES THIS
+## REAL WORLD
+## WHAT CAN GO WRONG
+## DEBUG MISSION
+## Quiz
+## Challenge
+```
+

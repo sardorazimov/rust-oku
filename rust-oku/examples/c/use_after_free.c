@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void) {
+    int *p = malloc(sizeof(int));
+    if (p == NULL) {
+        return 1;
+    }
+
+    *p = 42;
+    printf("free oncesi: %d\n", *p);
+
+    free(p);
+
+    /* Tehlike: p hala eski adresi tutar ama o bellek artik sana ait degil. */
+    printf("free sonrasi: %d\n", *p);
+
+    return 0;
+}
+
