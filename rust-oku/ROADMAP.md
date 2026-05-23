@@ -98,3 +98,13 @@ tinylogd
 
 Bu proje bitince artik Rust syntax bilen biri degil, sistem dusunebilen biri olursun.
 
+## Ultra Rustci Ek Yolu
+
+Daha ileri gitmek icin:
+
+- [reading-paths/ultra-rustci-yolu.md](reading-paths/ultra-rustci-yolu.md)
+- [labs/30-gunluk-sistem-rust-kampi.md](labs/30-gunluk-sistem-rust-kampi.md)
+- [quiz/ultra-rustci-sinavi.md](quiz/ultra-rustci-sinavi.md)
+- [debug/hata-avi-senaryolari.md](debug/hata-avi-senaryolari.md)
+
+Bu yol artik ders degil, antrenman programidir.

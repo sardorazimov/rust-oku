@@ -98,6 +98,15 @@ Bu tarz bilerek var. Cunku sistem programlama sadece teori degil; hata mesaji ok
 - [simple shell](mini-projects/simple-shell/README.md)
 - [mini grep clone](mini-projects/mini-grep-clone/README.md)
 
+## Ultra Rustci Paketi
+
+- [Ultra Rustci Yolu](reading-paths/ultra-rustci-yolu.md)
+- [30 Gunluk Sistem Rust Kampi](labs/30-gunluk-sistem-rust-kampi.md)
+- [Ultra Rustci Sinavi](quiz/ultra-rustci-sinavi.md)
+- [Hata Avi Senaryolari](debug/hata-avi-senaryolari.md)
+- [Production Rust Checklist](production/production-rust-checklist.md)
+- [Rust Code Review Checklist](checklists/code-review-checklist.md)
+
 ## Son Cumle
 
 Bu repo sana sadece Rust ogretmek istemiyor.
@@ -105,4 +114,3 @@ Bu repo sana sadece Rust ogretmek istemiyor.
 Sana sunu hissettirmek istiyor:
 
 > "Tamam. Artik bilgisayarin icinde ne oldugunu gormeye basladim."
-
